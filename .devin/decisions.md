@@ -15,3 +15,10 @@ Leia este arquivo antes de trabalhar no app; acrescente uma entrada ao final de 
 ## 2026-12-19 — engenharia de loop adotada
 - decisão: todo comando roda como loop com verificador subagente separado (ver referência
   loop-engineering.md da skill frontend-architect). Este arquivo passa a ser a memória oficial.
+
+## 2026-01 — Publicação
+
+Template publicado em `github.com/ramersonrodrigues/react-admin-template` (público,
+marcado como repositório-template do GitHub) com a tag `v1.0.0`. As skills globais
+foram publicadas em `github.com/ramersonrodrigues/devin-skills` (público), também
+com tag `v1.0.0` — as duas tags sobem juntas quando o padrão evolui.
