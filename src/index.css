@@ -1,0 +1,5 @@
+/* Estilos globais: só importa o Tailwind e o tema. Cores e fontes ficam em shared/theme/theme.css. */
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+@import "./shared/theme/theme.css";
